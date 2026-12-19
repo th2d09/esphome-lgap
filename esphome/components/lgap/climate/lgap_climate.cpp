@@ -263,7 +263,7 @@ namespace esphome
       }
     }
 
-    static const uint8_t MIN_TEMPERATURE = 16;  // Minimum is 16°C for heat mode
+    static const uint8_t MIN_TEMPERATURE = 18;  // Minimum is 16°C for heat mode
     static const uint8_t MIN_TEMPERATURE_NON_HEAT = 18;  // 18°C minimum for cool/dry/fan/auto modes
     static const uint8_t MAX_TEMPERATURE = 30;  // Maximum is 30°C for all modes
 
@@ -369,11 +369,11 @@ namespace esphome
 
       traits.set_supported_modes({
           climate::CLIMATE_MODE_OFF,
-          climate::CLIMATE_MODE_HEAT,
+          //climate::CLIMATE_MODE_HEAT,
           climate::CLIMATE_MODE_DRY,
           climate::CLIMATE_MODE_COOL,
           climate::CLIMATE_MODE_FAN_ONLY,
-          climate::CLIMATE_MODE_HEAT_COOL,
+          //climate::CLIMATE_MODE_HEAT_COOL,
       });
 
       // Build fan modes - always include basic manual modes
